@@ -1,6 +1,4 @@
-[toc]
-****
-#Kinds
+# Kinds
 1.table
 2.line graph
 3.bar chart
